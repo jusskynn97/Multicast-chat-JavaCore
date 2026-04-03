@@ -1,4 +1,4 @@
-Multicast Chat System         ![Creator](https://img.shields.io/badge/Created%20By-Tyler%20Brown-blue.svg)
+Multicast Chat System      
 ======================
 This program implements java's multicast in order to transmit messages between
 2 or more users. The default address used with this program is **224.0.0.1** 
