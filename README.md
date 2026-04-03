@@ -63,22 +63,3 @@ on the network will be notified that the user has exited out of the chat
 program.
 ![alt text](img/exitchat.PNG "If user exits out of chat.")
 
-# Author
-* [tylerbro93](https://github.com/tylerbro93/)
-
-# License
-This project is created under the [GPL-3.0 License](./LICENSE)
-
-# NOTES
-* Please always change the name from Unknown User to the name you want to use
-
-* In order to start sending messages make sure your address and port is right.
-  Then hit join button and the program will allow you to start transmitting
-  messages,
-  
-* Have fun!
-
-# INFO 
-
-*See GitHub:* https://github.com/tylerbro93/
-*See Website* https://www.tylersbrown.com/
